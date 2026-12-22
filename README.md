@@ -1,101 +1,103 @@
 # MuseDeck
 
-**Semua akunmu, satu tempat.**
+**English** · [Bahasa Indonesia](README.id.md)
 
-MuseDeck adalah aplikasi Android pihak ketiga untuk mengelola banyak akun Muse dalam satu aplikasi. Setiap akun memiliki sesi login terpisah, sehingga kamu dapat berpindah akun tanpa keluar-masuk berulang kali.
+**All your accounts, one place.**
 
-> MuseDeck dikembangkan secara independen oleh **Royan Royani** dan tidak berafiliasi dengan Meta.
+MuseDeck is a third-party Android app for managing multiple Muse accounts in one place. Each account has a separate login session, so you can switch accounts without repeatedly signing out and back in.
 
-## Screenshot
+> MuseDeck is independently developed by **Royan Royani** and is not affiliated with Meta.
 
-Screenshot tampilan MuseDeck tersedia sebagai berkas `MuseDeck-1.0.0-screenshots.zip` di halaman **Releases**.
+## Screenshots
 
-## Fitur utama
+MuseDeck screenshots are available as `MuseDeck-1.0.0-screenshots.zip` on the **Releases** page.
 
-- **Multi-akun dengan sesi terpisah** — cookie dan sesi login tiap akun tersimpan terpisah di perangkat.
-- **Tab hangat** — akun yang baru dibuka tetap siap digunakan dan dapat dilanjutkan dengan cepat.
-- **Broadcast** — kirim pesan yang sama ke beberapa akun, dengan template pesan, jeda antar akun, dan status pengiriman per akun.
-- **Muse Talk (Premium)** — kirim pesan dari satu akun Muse ke akun Muse lain yang kamu kelola.
-- **Auto Approve (Premium)** — membantu menyetujui permintaan yang jelas aman, dengan pagar keamanan dan catatan audit. Tindakan berisiko seperti menghapus, membayar, mentransfer, atau memasukkan kata sandi tidak disetujui otomatis.
-- **Monitor & Sesi** — lihat aktivitas, akun terhubung, tab aktif, riwayat, notifikasi, dan unduhan dari data nyata di perangkat.
-- **Grup, label, dan catatan akun** — kelompokkan akun untuk kerja, pribadi, klien, atau kategori buatanmu sendiri.
-- **Kunci aplikasi** — PIN dan biometrik yang didukung perangkat, kunci otomatis, serta perlindungan dari percobaan PIN berulang.
-- **Cadangan & pulihkan** — simpan cadangan data MuseDeck dan pulihkan saat diperlukan. Sesi login WebView tidak ikut berpindah ke perangkat lain.
-- **Jaringan (Beta)** — cek IP, server VPN gratis publik, konfigurasi VPN manual, Proxy Semua Akun, dan Proxy per Akun (Premium). Kecepatan dan ketersediaan server gratis tidak dijamin; periksa IP setelah tersambung dan jangan gunakan server publik untuk hal sensitif.
-- **Kustomisasi Premium** — warna aksen, ikon aplikasi bawaan, wallpaper, bentuk ikon, ukuran huruf, dan kepadatan tampilan.
-- **Bahasa Indonesia & English** — mengikuti bahasa sistem secara bawaan dan dapat diubah manual.
-- **Pembaruan dari GitHub** — Cek Pembaruan di dalam aplikasi mengunduh APK versi baru, memverifikasi checksum bila tersedia, lalu membuka pemasang Android untuk persetujuanmu.
+## Main features
 
-## Free dan Premium
+- **Multiple accounts with separate sessions** — each account's cookies and login session are stored separately on your device.
+- **Warm tabs** — recently opened accounts stay ready and can be resumed quickly.
+- **Broadcast** — send the same message to multiple accounts, with message templates, delays between accounts, and delivery status for each account.
+- **Muse Talk (Premium)** — send a message from one Muse account to another Muse account you manage.
+- **Auto Approve (Premium)** — helps approve clearly safe requests, with safety guardrails and an audit log. Risky actions such as deleting, paying, transferring, or entering a password are never approved automatically.
+- **Monitor & Sessions** — view activity, connected accounts, active tabs, history, notifications, and downloads from real on-device data.
+- **Account groups, labels, and notes** — organize accounts for work, personal use, clients, or your own custom categories.
+- **App lock** — PIN and supported device biometrics, automatic locking, and protection against repeated PIN attempts.
+- **Backup & restore** — save a MuseDeck data backup and restore it when needed. WebView login sessions do not move to another device.
+- **Network (Beta)** — IP checker, free public VPN servers, manual VPN configurations, proxy for all accounts, and per-account proxy (Premium). Free server speed and availability are not guaranteed; check your IP after connecting and do not use public servers for sensitive matters.
+- **Premium customization** — accent colors, built-in app icons, wallpapers, icon shapes, font size, and display density.
+- **Indonesian & English** — follows your system language by default and can be changed manually.
+- **Updates from GitHub** — Check for Updates inside the app downloads a new APK, verifies its checksum when available, then opens the Android installer for your approval.
+
+## Free and Premium
 
 |  | Free | Premium |
 | --- | --- | --- |
-| Jumlah akun | Maksimal 2 akun | Sampai 100 akun |
-| Multi-akun & sesi terpisah | Ya | Ya |
-| Broadcast | Ya | Ya |
-| Muse Talk | Tidak | Ya |
-| Auto Approve | Tidak | Ya |
-| Kustomisasi tampilan & ikon | Tidak | Ya |
-| Proxy per Akun (Beta) | Tidak | Ya |
-| Pembaruan aplikasi | Ya | Ya |
+| Accounts | Up to 2 accounts | Up to 100 accounts |
+| Multiple accounts & separate sessions | Yes | Yes |
+| Broadcast | Yes | Yes |
+| Muse Talk | No | Yes |
+| Auto Approve | No | Yes |
+| Appearance & icon customization | No | Yes |
+| Per-account proxy (Beta) | No | Yes |
+| App updates | Yes | Yes |
 
-**Premium: Rp49.000, sekali beli untuk selamanya** — bukan langganan.
+**Premium: Rp49,000, one-time payment forever** — not a subscription.
 
-- Uji coba Premium gratis **7 hari**, sekali per perangkat.
-- Satu kunci aktivasi berlaku untuk **satu perangkat**.
-- Pindah perangkat **1 kali gratis** melalui developer.
-- Garansi **7 hari uang kembali**.
-- Pemesanan dilakukan melalui tombol WhatsApp atau Telegram di halaman Premium dalam aplikasi. ID perangkat tampil di halaman tersebut untuk dikirim kepada developer.
+- Free Premium trial for **7 days**, once per device.
+- One activation key is for **one device**.
+- One free device transfer through the developer.
+- **7-day money-back guarantee**.
+- Order through the WhatsApp or Telegram button on the Premium page inside the app. Your device ID is shown on that page so you can send it to the developer.
 
-## Cara instal
+## How to install
 
-MuseDeck dibagikan sebagai APK langsung dari halaman rilis repo ini, bukan melalui Google Play Store.
+MuseDeck is distributed as a direct APK from this repository's Releases page, not through the Google Play Store.
 
-1. Unduh APK MuseDeck terbaru dari halaman **Releases**.
-2. Ketuk file APK dan izinkan instalasi dari sumber tersebut bila Android memintanya.
-3. Buka MuseDeck, baca dan setujui Kebijakan Privasi, lalu tambahkan akunmu.
-4. Hanya unduh MuseDeck dari repo resmi ini agar kamu mendapatkan APK asli dari developer.
+1. Download the latest MuseDeck APK from the **Releases** page.
+2. Tap the APK file and allow installation from that source if Android asks.
+3. Open MuseDeck, read and accept the Privacy Policy, then add your account.
+4. Only download MuseDeck from this official repository to make sure you get the developer's original APK.
 
-Minimal Android **8.0**.
+Minimum Android version: **8.0**.
 
-## Cara memperbarui
+## How to update
 
-Buka **Pengaturan > Cek Pembaruan** atau **Tentang Aplikasi > Cek Pembaruan**. Bila ada versi baru, MuseDeck mengunduhnya di dalam aplikasi, memverifikasi berkasnya, lalu menampilkan tombol **Instal Pembaruan**. Persetujuan akhir tetap kamu berikan di pemasang Android.
+Open **Settings > Check for Updates** or **About App > Check for Updates**. If a new version is available, MuseDeck downloads it inside the app, verifies the file, then shows the **Install Update** button. Final approval is still given by you in the Android installer.
 
-Pengguna Free juga dapat memperbarui aplikasi, tetap dengan batasan paket Free.
+Free users can also update the app, while keeping Free plan limits.
 
-## Keamanan & privasi
+## Security & privacy
 
-- Sesi dan cookie akun tersimpan lokal di perangkatmu dan tidak dikirim ke server developer.
-- Data sensitif dilindungi enkripsi di perangkat.
-- Kamera, mikrofon, dan lokasi hanya diminta saat Muse di dalam akun benar-benar membutuhkannya, dengan penjelasan akun dan situs yang meminta.
-- MuseDeck tidak menampilkan sisa token Muse karena tidak ada jalur resmi untuk membacanya; angka yang ditampilkan berasal dari aktivitas nyata di perangkat.
-- Broadcast bergantung pada tampilan kotak pesan muse.ai dan akun yang sudah login. Bila pengiriman gagal, MuseDeck menampilkan alasan kegagalannya per akun.
-- Broadcast terjadwal menampilkan notifikasi untuk diketuk, bukan mengirim diam-diam saat aplikasi tertutup.
+- Account sessions and cookies are stored locally on your device and are not sent to a developer server.
+- Sensitive data is protected with on-device encryption.
+- Camera, microphone, and location are requested only when Muse inside an account actually needs them, with an explanation of which account and site is asking.
+- MuseDeck does not display remaining Muse tokens because there is no official way to read them; displayed numbers come from real on-device activity.
+- Broadcast depends on the muse.ai message box layout and on accounts already being signed in. If sending fails, MuseDeck shows the reason for each account.
+- Scheduled Broadcast shows a notification to tap; it does not send silently while the app is closed.
 
-## Verifikasi APK resmi
+## Official APK verification
 
-Sidik jari SHA-256 sertifikat penandatanganan rilis resmi MuseDeck:
+SHA-256 fingerprint of the official MuseDeck release signing certificate:
 
 ```text
 AD:45:87:77:3F:89:A3:32:B0:DB:83:FA:68:DE:43:B5:CF:28:A8:A9:5B:57:60:3C:88:BA:9A:EE:82:94:B7:C7
 ```
 
-Checksum SHA-256 `MuseDeck-1.0.0.apk`:
+SHA-256 checksum of `MuseDeck-1.0.0.apk`:
 
 ```text
 fd173c0fc506fa7dcc44658cf7b1feb2976be10d8933208284f90124d037915b
 ```
 
-## Bantuan & kontak developer
+## Support & developer contact
 
 - Telegram: [@royan_royani](https://t.me/royan_royani)
 - GitHub: [github.com/royanroyani](https://github.com/royanroyani)
 - Email: [royanroyani@outlook.com](mailto:royanroyani@outlook.com)
-- WhatsApp: melalui tombol Hubungi Developer di dalam aplikasi
+- WhatsApp: through the Contact Developer button inside the app
 
-Untuk laporan bug, gunakan menu **Bantuan > Lapor Bug** di dalam aplikasi agar versi aplikasi dan ID perangkat terisi otomatis.
+For bug reports, use **Help > Report a Bug** inside the app so your app version and device ID are filled in automatically.
 
-## Hak cipta
+## Copyright
 
-© Royan Royani. MuseDeck adalah aplikasi pihak ketiga dan tidak berafiliasi dengan Meta. Nama dan merek Muse adalah milik pemiliknya masing-masing.
+© Royan Royani. MuseDeck is a third-party app and is not affiliated with Meta. Muse names and trademarks belong to their respective owners.
