@@ -10,7 +10,7 @@ MuseDeck adalah aplikasi Android pihak ketiga untuk mengelola banyak akun Muse d
 
 ## Screenshot
 
-Screenshot tampilan MuseDeck tersedia sebagai berkas `MuseDeck-1.0.0-screenshots.zip` di halaman **Releases**.
+Rilis terbaru adalah **MuseDeck 2.0.0**. Screenshot tersedia di halaman **Releases**.
 
 ## Fitur utama
 
@@ -25,7 +25,11 @@ Screenshot tampilan MuseDeck tersedia sebagai berkas `MuseDeck-1.0.0-screenshots
 - **Cadangan & pulihkan** — simpan cadangan data MuseDeck dan pulihkan saat diperlukan. Sesi login WebView tidak ikut berpindah ke perangkat lain.
 - **Jaringan (Beta)** — cek IP, server VPN gratis publik, konfigurasi VPN manual, Proxy Semua Akun, dan Proxy per Akun (Premium). Kecepatan dan ketersediaan server gratis tidak dijamin; periksa IP setelah tersambung dan jangan gunakan server publik untuk hal sensitif.
 - **Kustomisasi Premium** — warna aksen, ikon aplikasi bawaan, wallpaper, bentuk ikon, ukuran huruf, dan kepadatan tampilan.
-- **Bahasa Indonesia & English** — mengikuti bahasa sistem secara bawaan dan dapat diubah manual.
+- **8 bahasa** — Indonesia, Inggris, Spanyol, Portugis Brasil, Jepang, Korea, Arab (RTL), dan Hindi, dengan bendera negara di pemilih bahasa. Bahasa dan tema mengikuti sistem perangkat secara bawaan dan dapat diubah manual.
+- **Notifikasi pembaruan** — MuseDeck memeriksa rilis baru saat aplikasi dibuka (maksimal sekali per 12 jam) dan memberi tahu satu kali per versi baru. Ketuk notifikasi untuk membaca catatan perubahan, mengunduh, dan memasang.
+- **Catatan Perubahan di dalam aplikasi** — Pengaturan > Tentang & Bantuan > Catatan Perubahan, bisa dibaca offline.
+- **Simpan & Login** — tambah akun langsung masuk ke login Muse akun tersebut dengan sesi terpisah.
+- **Keluar & Hapus Semua Akun** — logout semua sekalian menghapus daftar akun dan data penggunaan; Pengaturan dan Premium tetap aman.
 - **Pembaruan dari GitHub** — Cek Pembaruan di dalam aplikasi mengunduh APK versi baru, memverifikasi checksum bila tersedia, lalu membuka pemasang Android untuk persetujuanmu.
 
 ## Free dan Premium
@@ -83,11 +87,7 @@ Sidik jari SHA-256 sertifikat penandatanganan rilis resmi MuseDeck:
 AD:45:87:77:3F:89:A3:32:B0:DB:83:FA:68:DE:43:B5:CF:28:A8:A9:5B:57:60:3C:88:BA:9A:EE:82:94:B7:C7
 ```
 
-Checksum SHA-256 `MuseDeck-1.0.0.apk`:
-
-```text
-fd173c0fc506fa7dcc44658cf7b1feb2976be10d8933208284f90124d037915b
-```
+Checksum SHA-256 `MuseDeck-2.0.0.apk` tercantum di catatan rilis v2.0.0.
 
 ## Bantuan & kontak developer
 

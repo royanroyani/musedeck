@@ -10,7 +10,7 @@ MuseDeck is a third-party Android app for managing multiple Muse accounts in one
 
 ## Screenshots
 
-MuseDeck screenshots are available as `MuseDeck-1.0.0-screenshots.zip` on the **Releases** page.
+The latest release is **MuseDeck 2.0.0**. Screenshots are available on the **Releases** page.
 
 ## Main features
 
@@ -25,8 +25,12 @@ MuseDeck screenshots are available as `MuseDeck-1.0.0-screenshots.zip` on the **
 - **Backup & restore** — save a MuseDeck data backup and restore it when needed. WebView login sessions do not move to another device.
 - **Network (Beta)** — IP checker, free public VPN servers, manual VPN configurations, proxy for all accounts, and per-account proxy (Premium). Free server speed and availability are not guaranteed; check your IP after connecting and do not use public servers for sensitive matters.
 - **Premium customization** — accent colors, built-in app icons, wallpapers, icon shapes, font size, and display density.
-- **Indonesian & English** — follows your system language by default and can be changed manually.
+- **8 languages** — Indonesian, English, Spanish, Brazilian Portuguese, Japanese, Korean, Arabic (RTL), and Hindi, with country flags in the language picker. Follows your system language by default and can be changed manually.
 - **Updates from GitHub** — Check for Updates inside the app downloads a new APK, verifies its checksum when available, then opens the Android installer for your approval.
+- **Update notifications** — MuseDeck checks for a new release when the app opens (at most once every 12 hours) and notifies you once per new version. Tap the notification to read the changelog, download, and install.
+- **Changelog in the app** — Settings > About & Help > Changelog, readable offline.
+- **Save & Log In** — adding an account goes straight to that account's Muse login with a separate session.
+- **Log out everywhere** — logging out of all accounts also deletes the account list and usage data; Settings and Premium stay safe.
 
 ## Free and Premium
 
@@ -83,11 +87,7 @@ SHA-256 fingerprint of the official MuseDeck release signing certificate:
 AD:45:87:77:3F:89:A3:32:B0:DB:83:FA:68:DE:43:B5:CF:28:A8:A9:5B:57:60:3C:88:BA:9A:EE:82:94:B7:C7
 ```
 
-SHA-256 checksum of `MuseDeck-1.0.0.apk`:
-
-```text
-fd173c0fc506fa7dcc44658cf7b1feb2976be10d8933208284f90124d037915b
-```
+SHA-256 checksum of `MuseDeck-2.0.0.apk` is listed in the v2.0.0 release notes.
 
 ## Support & developer contact
 
