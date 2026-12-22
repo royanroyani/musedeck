@@ -10,7 +10,7 @@ MuseDeck adalah aplikasi Android pihak ketiga untuk mengelola banyak akun Muse d
 
 ## Screenshot
 
-Rilis terbaru adalah **MuseDeck 2.0.0**. Screenshot tersedia di halaman **Releases**.
+Rilis terbaru adalah **MuseDeck 2.0.2**. Screenshot tersedia di halaman **Releases**.
 
 ## Fitur utama
 
@@ -45,7 +45,7 @@ Rilis terbaru adalah **MuseDeck 2.0.0**. Screenshot tersedia di halaman **Releas
 | Proxy per Akun (Beta) | Tidak | Ya |
 | Pembaruan aplikasi | Ya | Ya |
 
-**Premium: Rp49.000, sekali beli untuk selamanya** — bukan langganan.
+**Premium: Rp49.000 di Indonesia / US$3 di luar negeri, sekali beli untuk selamanya** — bukan langganan.
 
 - Uji coba Premium gratis **7 hari**, sekali per perangkat.
 - Satu kunci aktivasi berlaku untuk **satu perangkat**.
@@ -87,7 +87,7 @@ Sidik jari SHA-256 sertifikat penandatanganan rilis resmi MuseDeck:
 AD:45:87:77:3F:89:A3:32:B0:DB:83:FA:68:DE:43:B5:CF:28:A8:A9:5B:57:60:3C:88:BA:9A:EE:82:94:B7:C7
 ```
 
-Checksum SHA-256 `MuseDeck-2.0.0.apk` tercantum di catatan rilis v2.0.0.
+Checksum SHA-256 `MuseDeck-2.0.2.apk` tercantum di catatan rilis v2.0.2.
 
 ## Bantuan & kontak developer
 

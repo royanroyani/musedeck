@@ -10,7 +10,7 @@ MuseDeck is a third-party Android app for managing multiple Muse accounts in one
 
 ## Screenshots
 
-The latest release is **MuseDeck 2.0.0**. Screenshots are available on the **Releases** page.
+The latest release is **MuseDeck 2.0.2**. Screenshots are available on the **Releases** page.
 
 ## Main features
 
@@ -45,10 +45,10 @@ The latest release is **MuseDeck 2.0.0**. Screenshots are available on the **Rel
 | Per-account proxy (Beta) | No | Yes |
 | App updates | Yes | Yes |
 
-**Premium: Rp49,000, one-time payment forever** — not a subscription.
+**Premium: Rp49,000 in Indonesia / US$3 abroad, one-time payment forever** — not a subscription.
 
 - Free Premium trial for **7 days**, once per device.
-- One activation key is for **one device**.
+- Sales policy: one activation key for **one device** (issued for your device ID, one free transfer via the developer). MuseDeck works offline without a server, so this is a policy, not full technical enforcement; backups do not transfer Premium.
 - One free device transfer through the developer.
 - **7-day money-back guarantee**.
 - Order through the WhatsApp or Telegram button on the Premium page inside the app. Your device ID is shown on that page so you can send it to the developer.
@@ -87,7 +87,7 @@ SHA-256 fingerprint of the official MuseDeck release signing certificate:
 AD:45:87:77:3F:89:A3:32:B0:DB:83:FA:68:DE:43:B5:CF:28:A8:A9:5B:57:60:3C:88:BA:9A:EE:82:94:B7:C7
 ```
 
-SHA-256 checksum of `MuseDeck-2.0.0.apk` is listed in the v2.0.0 release notes.
+SHA-256 checksum of `MuseDeck-2.0.2.apk` is listed in the v2.0.2 release notes.
 
 ## Support & developer contact
 
